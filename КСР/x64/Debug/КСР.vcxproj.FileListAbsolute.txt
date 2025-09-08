@@ -1,0 +1,4 @@
+D:\source\repos\C++\3 курс\Численные методы\КСР\КСР\x64\Debug\КСР.vcxproj.AssemblyReference.cache
+D:\source\repos\C++\3 курс\Численные методы\КСР\КСР\x64\Debug\КСР.vcxproj.SuggestedBindingRedirects.cache
+D:\source\repos\C++\3 курс\Численные методы\КСР\КСР\x64\Debug\КСР.MyForm.resources
+D:\source\repos\C++\3 курс\Численные методы\КСР\КСР\x64\Debug\КСР.vcxproj.GenerateResource.cache
